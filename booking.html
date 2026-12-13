@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись — Школа танцев «Ритм жизни»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+
+        <div class="header-left">
+            Школа танцев «Ритм жизни»
+        </div>
+
+        <div class="header-logo">
+            <img src="css/logo.png" alt="Логотип школы" height="40">
+        </div>
+
+        <nav class="header-right">
+            <a href="index.html">Главная</a>
+            <a href="services.html">Направления</a>
+            <a href="booking.html">Записаться</a>
+        </nav>
+
+    </div>
+</header>
+
+<main class="main-content section-grey">
+
+    <div class="container">
+
+        <div class="form-container">
+
+            <h2 class="form-title">
+                ЗАПИСЬ НА ЗАНЯТИЯ
+            </h2>
+
+            <p class="form-subtitle">
+                Заполните форму, чтобы записаться
+                на занятие в школе танцев «Ритм жизни».
+                Наш менеджер свяжется с вами.
+            </p>
+
+            <form
+                id="booking-form"
+                action="save_booking.php"
+                method="POST"
+                novalidate
+            >
+
+                <div class="form-group">
+                    <label for="fio">ФИО</label>
+
+                    <input
+                        type="text"
+                        id="fio"
+                        name="fio"
+                        placeholder="Иванов Иван Иванович"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <span class="error-msg" id="error-fio"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="+7(999)-123-45-67"
+                        maxlength="17"
+                        autocomplete="tel"
+                        required
+                    >
+
+                    <span class="error-msg" id="error-phone"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@mail.ru"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <span class="error-msg" id="error-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="direction">
+                        Выберите танцевальное направление
+                    </label>
+
+                    <select
+                        id="direction"
+                        name="direction"
+                        required
+                    >
+                        <option value="">
+                            -- Выберите направление --
+                        </option>
+
+                        <option value="Аргентинское танго">
+                            Аргентинское танго
+                        </option>
+
+                        <option value="Латина">
+                            Латина
+                        </option>
+
+                        <option value="Фокстрот">
+                            Фокстрот
+                        </option>
+
+                        <option value="Венский вальс">
+                            Венский вальс
+                        </option>
+                    </select>
+
+                    <span
+                        class="error-msg"
+                        id="error-direction"
+                    ></span>
+                </div>
+
+                <div class="form-group checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="policy"
+                        name="policy"
+                        value="1"
+                        required
+                    >
+
+                    <label for="policy">
+                        Я согласен(на) с политикой школы
+                        и на обработку персональных данных.
+                    </label>
+
+                </div>
+
+                <span
+                    class="error-msg"
+                    id="error-policy"
+                ></span>
+
+                <button
+                    type="submit"
+                    class="btn btn-full"
+                >
+                    Отправить заявку
+                </button>
+
+                <div
+                    id="success-message"
+                    class="success-msg"
+                    aria-live="polite"
+                ></div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+
+        <p>Школа танцев «Ритм жизни»</p>
+
+        <p>Адрес: г. Москва, ул. Спортивная, д. 10</p>
+
+        <p>Телефон: +7 (999) 123-45-67</p>
+
+        <p>Email: info@grace-fitness.ru</p>
+
+        <p>© 2026 Школа танцев «Ритм жизни».</p>
+
+    </div>
+</footer>
+
+<script src="js/validation.js"></script>
+
+</body>
+</html>
